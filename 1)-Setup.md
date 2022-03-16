@@ -20,15 +20,19 @@ For special usecases there is an option in the settings to disable the path chec
 
 ### Quest
 The NoodleManagerX uses MTP not ADB like most other applications, therefore **developer mode is not necessary**.
+For best results connect the Quest to the PC before starting the NoodleManagerX.
 
-For best results first connect the Quest to the PC using a USB data cable. Then you will get a notification on the headset where you have to allow storage access.
+**Do not unplug the quest while the NoodleManagerX is connected!**
+
+First connect the Quest to the PC using a USB data cable. Then you will get a notification on the headset where you have to allow storage access.
 **You need to allow access every time**.
+
+<img src="https://github.com/tommaier123/NoodleManagerX/blob/master/NoodleManagerX/Assets/QuestAccess.svg" height="200"/>
+
 After that you can start the NoodleManagerX.
 The Quest is connected when you see a quest icon in the top left.
 
 <img src="https://github.com/tommaier123/NoodleManagerX/blob/master/NoodleManagerX/Assets/icons/quest_g.svg" height="25"/>
-
-**Do not unplug the quest while the NoodleManagerX is connected!**
 
 ## First Use
 When you start the NoodleManagerX for the first time it will create a database of all songs you have already installed. 
