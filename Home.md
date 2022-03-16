@@ -11,3 +11,5 @@
 - How to download, delete and blacklist maps
 - How to use the audio preview
 - How to get additional info with tool tips and the progress bar
+
+# [[FAQ|3) FAQ]]
