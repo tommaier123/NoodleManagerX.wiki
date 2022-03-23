@@ -1,4 +1,5 @@
 `Why is the NoodleManagerX not sending songs to the Quest?`
+- Update to the latest version of the NoodleManagerX.
 - Make sure the quest icon is visible in the top left.
 - If the quest icon is grey wait until the database is updated. You can check the tool tip and progress bar for the status.
 - If you see a PC icon the quest is not connected. Try to click the PC icon to connect.
