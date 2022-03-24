@@ -4,8 +4,11 @@
 - If the quest icon is grey wait until the database is updated. You can check the tool tip and progress bar for the status.
 - If you see a PC icon the quest is not connected. Try to click the PC icon to connect.
 - You can also check if the Quest shows up in Windows as a portable device. If not the NoodleManagerX won't be able to connect.
-- If that is the case make sure that the quest is plugged in with a data cable and that you have allowed storage access on the quest. 
-You need to do this every time.
+- Make sure that you have allowed storage access on the quest. You need to do this every time
+
+`Why am I not getting the pop up on the quest to allow storage access?`
+- Make sure that the quest is plugged in with a data cable and not just a charging cable. The cable that came with the quest should work.
+- You can fix possible issues by going to oculus settings -> developer and toggling the USB option
 ***
 `Why did the NoodleManagerX update fail?`
 - Automatic updating is tricky and every PC is a bit different. So there could be many reasons.
