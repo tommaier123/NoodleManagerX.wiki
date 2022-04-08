@@ -23,3 +23,7 @@
 
 `How do I find the error log?`
 - There is a button in the settings that opens the log folder
+- If the error keeps the NoodleManagerX from opening you can manually find the file:
+  - Press windows key + r
+  - Enter %appdata% and press OK
+  - Open the NoodleManagerX folder
