@@ -14,7 +14,7 @@ If you are using the NoodleManagerX to download content for PC you will need to 
 In most cases it should be found automatically but if you need to change it there is an option in the settings.
 The PC is connected when you see a monitor icon in the top left.
 
-<img src="https://github.com/tommaier123/NoodleManagerX/blob/master/NoodleManagerX/Assets/icons/pc_g.svg" height="25"/>
+<img src="https://github.com/tommaier123/NoodleManagerX/blob/master/NoodleManagerX/Assets/Icons/pc.svg" height="25"/>
 
 For special usecases there is an option in the settings to disable the path check. Then the NoodleManagerX won't check if the directory is an actuall SynthRiders installation.
 
@@ -32,7 +32,7 @@ First connect the Quest to the PC using a USB data cable. Then you will get a no
 After that you can start the NoodleManagerX.
 The Quest is connected when you see a quest icon in the top left.
 
-<img src="https://github.com/tommaier123/NoodleManagerX/blob/master/NoodleManagerX/Assets/icons/quest_g.svg" height="25"/>
+<img src="https://github.com/tommaier123/NoodleManagerX/blob/master/NoodleManagerX/Assets/Icons/quest.svg" height="25"/>
 
 ## First Use
 When you start the NoodleManagerX for the first time it will create a database of all songs you have already installed. 
