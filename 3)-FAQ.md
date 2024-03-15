@@ -8,7 +8,7 @@
 
 `Why am I not getting the pop up on the quest to allow storage access?`
 - Make sure that the quest is plugged in with a data cable and not just a charging cable. The cable that came with the quest should work
-- You can fix possible issues by going to Quest Settings -> System -> Developer -> USB Connection Dialog and toggling it
+- You can fix possible issues by going to Quest Settings -> System -> Developer -> MTP Notification and toggling it
 ***
 `Why did the NoodleManagerX update fail?`
 - Automatic updating is tricky and every PC is a bit different. So there could be many reasons
